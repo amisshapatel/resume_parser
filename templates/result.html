@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Parser Result</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        h1 { color: #2c3e50; }
+        .section { margin-bottom: 20px; }
+        ul { list-style-type: square; margin-left: 20px; }
+        .highlight { font-weight: bold; color: #2980b9; }
+    </style>
+</head>
+<body>
+    <h1>Extracted Resume Information</h1>
+
+    <div class="section">
+        <p><span class="highlight">Name:</span> {{ data["Name"] }}</p>
+        <p><span class="highlight">Contact:</span> {{ data["Contact"] }}</p>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            {% for skill in data["Skills"] %}
+                <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <ul>
+            {% for edu in data["Education"] %}
+                <li>{{ edu }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        <ul>
+            {% for proj in data["Projects"] %}
+                <li>{{ proj }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Experience</h2>
+        <ul>
+            {% for exp in data["Experience"] %}
+                <li>{{ exp }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+</body>
+</html>

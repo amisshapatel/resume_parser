@@ -1,0 +1,9 @@
+Flask
+pdfminer.six
+python-docx
+pandas
+Flask
+pdfplumber
+
+python-docx
+spacy
